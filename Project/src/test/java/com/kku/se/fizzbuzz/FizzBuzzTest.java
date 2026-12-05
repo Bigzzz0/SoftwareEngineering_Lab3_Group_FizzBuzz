@@ -11,9 +11,20 @@ class FizzBuzzTest {
         assertEquals("1", FizzBuzz.convert(1));
         assertEquals("2", FizzBuzz.convert(2));
         assertEquals("4", FizzBuzz.convert(4));
+        assertEquals("7", FizzBuzz.convert(7));
+        assertEquals("97", FizzBuzz.convert(97));
+        assertEquals("98", FizzBuzz.convert(98));
     }
 
-    // TODO (Sikarin_2925): Add unit tests for multiples of 3 and 5 ("FizzBuzz")
+    @Test
+    void shouldReturnFizzBuzzForMultiplesOfThreeAndFive() {
+        assertEquals("FizzBuzz", FizzBuzz.convert(15));
+        assertEquals("FizzBuzz", FizzBuzz.convert(30));
+        assertEquals("FizzBuzz", FizzBuzz.convert(45));
+        assertEquals("FizzBuzz", FizzBuzz.convert(60));
+        assertEquals("FizzBuzz", FizzBuzz.convert(75));
+        assertEquals("FizzBuzz", FizzBuzz.convert(90));
+    }
 
     // TODO (Thankhun_3010): Add unit tests for multiples of 3 ("Fizz")
 

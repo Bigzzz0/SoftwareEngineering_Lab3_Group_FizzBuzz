@@ -12,7 +12,9 @@ public class FizzBuzz {
      * @return "FizzBuzz", "Fizz", "Buzz", or the number as a string
      */
     public static String convert(int number) {
-        // TODO (Sikarin_2925): Return "FizzBuzz" when number is divisible by both 3 and 5
+        if (number % 3 == 0 && number % 5 == 0) {
+            return "FizzBuzz";
+        }
 
         // TODO (Thankhun_3010): Return "Fizz" when number is divisible by 3
 
