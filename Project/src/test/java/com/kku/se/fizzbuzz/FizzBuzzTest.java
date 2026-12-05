@@ -17,5 +17,12 @@ class FizzBuzzTest {
 
     // TODO (Thankhun_3010): Add unit tests for multiples of 3 ("Fizz")
 
-    // TODO (Thanaphum_2713): Add unit tests for multiples of 5 ("Buzz")
+    @Test
+    void shouldReturnBuzzForMultiplesOfFive() {
+        assertEquals("Buzz", FizzBuzz.convert(5));
+        assertEquals("Buzz", FizzBuzz.convert(10));
+        assertEquals("Buzz", FizzBuzz.convert(20));
+        assertEquals("Buzz", FizzBuzz.convert(25));
+        assertEquals("Buzz", FizzBuzz.convert(100));
+    }
 }
