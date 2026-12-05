@@ -18,7 +18,9 @@ public class FizzBuzz {
 
         // TODO (Thankhun_3010): Return "Fizz" when number is divisible by 3
 
-        // TODO (Thanaphum_2713): Return "Buzz" when number is divisible by 5
+        if (number % 5 == 0) {
+            return "Buzz";
+        }
 
         return String.valueOf(number);
     }

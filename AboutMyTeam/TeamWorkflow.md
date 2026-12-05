@@ -6,7 +6,7 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | `673380292-5` | นาย ศิฆรินทร์ อุปจันทร์ (Sikarin Uppachan) | `Sikarin_2925` | เงื่อนไข `FizzBuzz` (ผลคูณของทั้ง 3 และ 5) + ตัวเลขทั่วไป + โครงสร้างหลักและการแสดงผล 1–100 |
 | 2 | `673380301-0` | นาย แทนคุณ พันธ์นิกุล (Thankhun Phannikun) | `Thankhun_3010` | เงื่อนไข `Fizz` (ผลคูณของ 3) |
-| 3 | `673380271-3` | นาย ธนภูมิ แทนทุมมา (Thanaphum Thaenthumma) | `Thanaphum_2713` | เงื่อนไข `Buzz` (ผลคูณของ 5) |
+| 3 | `673380272-1` | นาย ธนภูมิ จันทรา (Tanapoom Chanthra) | `Tanapoom_2721` | เงื่อนไข `Buzz` (ผลคูณของ 5) |
 
 ---
 
@@ -18,7 +18,7 @@ gitGraph
     commit id: "Created TeamWorkflow.md"
     branch Sikarin_2925
     branch Thankhun_3010
-    branch Thanaphum_2713
+    branch Tanapoom_2721
     checkout Sikarin_2925
     commit id: "RED: FizzBuzz JUnit tests"
     commit id: "GREEN: FizzBuzz logic"
@@ -31,12 +31,12 @@ gitGraph
     commit id: "Add About_Author.md (Thankhun)"
     checkout main
     merge Thankhun_3010 id: "Merge Fizz & resolve conflicts"
-    checkout Thanaphum_2713
+    checkout Tanapoom_2721
     commit id: "RED: Buzz JUnit tests"
     commit id: "GREEN: Buzz logic"
-    commit id: "Add About_Author.md (Thanaphum)"
+    commit id: "Add About_Author.md (Tanapoom)"
     checkout main
-    merge Thanaphum_2713 id: "Merge Buzz & resolve conflicts"
+    merge Tanapoom_2721 id: "Merge Buzz & resolve conflicts"
 ```
 
 ---
@@ -46,7 +46,7 @@ gitGraph
 1. **เตรียม Repository และสิทธิ์การเข้าถึง**
    - สร้าง Team Repository บน GitHub และเพิ่มสมาชิกทั้ง 3 คนเป็น Collaborators (`Settings > Collaborators`)
    - ตั้งค่า `README.md`, โฟลเดอร์ `AboutMyTeam/TeamWorkflow.md` และโครงสร้างโปรเจกต์ Java + JUnit 5 ในโฟลเดอร์ `Project/` บน Branch `main`
-   - สร้าง Branch แยกสำหรับสมาชิกแต่ละคน (`Sikarin_2925`, `Thankhun_3010`, `Thanaphum_2713`)
+   - สร้าง Branch แยกสำหรับสมาชิกแต่ละคน (`Sikarin_2925`, `Thankhun_3010`, `Tanapoom_2721`)
 
 2. **ดึงงานและสลับไปยัง Branch ของตนเอง**
    - สมาชิกแต่ละคนสั่ง `git clone <URL ของ Team Repo>` ลงเครื่องตนเอง
@@ -65,4 +65,4 @@ gitGraph
    - ลำดับการ Merge เข้า `main`:
      1. **`Sikarin_2925`** Merge เข้า `main` ก่อน (เงื่อนไข `FizzBuzz` + ตัวเลขทั่วไป)
      2. **`Thankhun_3010`** ดึง `main` ล่าสุดไปอัปเดต (`git pull origin main` / merge `main`) เพื่อแก้ Conflict (ถ้ามีใน `FizzBuzz.java`, `FizzBuzzTest.java`, `About_Author.md`) รัน Test ให้ผ่าน แล้วค่อย Merge เข้า `main`
-     3. **`Thanaphum_2713`** ดึง `main` ล่าสุดไปอัปเดต แก้ Conflict ร่วมกันในทีม รัน Test ให้ครบทั้ง 3 เงื่อนไข (`1–100`) แล้ว Merge เข้า `main` เป็นลำดับสุดท้าย
+     3. **`Tanapoom_2721`** ดึง `main` ล่าสุดไปอัปเดต แก้ Conflict ร่วมกันในทีม รัน Test ให้ครบทั้ง 3 เงื่อนไข (`1–100`) แล้ว Merge เข้า `main` เป็นลำดับสุดท้าย
