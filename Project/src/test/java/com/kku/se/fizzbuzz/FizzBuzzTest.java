@@ -35,5 +35,17 @@ class FizzBuzzTest {
         assertEquals("Buzz", FizzBuzz.convert(20));
         assertEquals("Buzz", FizzBuzz.convert(25));
         assertEquals("Buzz", FizzBuzz.convert(100));
+
+
+        
+    }
+
+        @Test
+    void shouldReturnFizzForMultiplesOfThree() {
+        assertEquals("Fizz", FizzBuzz.convert(3));
+        assertEquals("Fizz", FizzBuzz.convert(6));
+        assertEquals("Fizz", FizzBuzz.convert(9));
+        assertEquals("Fizz", FizzBuzz.convert(12));
+        assertEquals("Fizz", FizzBuzz.convert(99));
     }
 }

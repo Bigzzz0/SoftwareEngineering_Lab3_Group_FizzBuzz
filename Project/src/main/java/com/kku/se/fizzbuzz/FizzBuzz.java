@@ -22,6 +22,10 @@ public class FizzBuzz {
             return "Buzz";
         }
 
+        if (number % 3 == 0) {
+            return "Fizz";
+        }
+
         return String.valueOf(number);
     }
 }
