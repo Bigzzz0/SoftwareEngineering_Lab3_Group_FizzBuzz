@@ -5,7 +5,7 @@
 | ลำดับ | รหัสนักศึกษา | ชื่อ - นามสกุล | ชื่อ Branch | หน้าที่ความรับผิดชอบ |
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | `673380292-5` | นาย ศิฆรินทร์ อุปจันทร์ (Sikarin Uppachan) | `Sikarin_2925` | เงื่อนไข `FizzBuzz` (ผลคูณของทั้ง 3 และ 5) + ตัวเลขทั่วไป + โครงสร้างหลักและการแสดงผล 1–100 |
-| 2 | `673380301-0` | นาย แทนคุณ พันธ์นิกุล (Thankhun Phannikun) | `Thankhun_3010` | เงื่อนไข `Fizz` (ผลคูณของ 3) |
+| 2 | `673380301-0` | นาย แทนคุณ พันธ์นิกุล (Tankun Phannikul) | `Tankun_3010` | เงื่อนไข `Fizz` (ผลคูณของ 3) |
 | 3 | `673380272-1` | นาย ธนภูมิ จันทรา (Tanapoom Chanthra) | `Tanapoom_2721` | เงื่อนไข `Buzz` (ผลคูณของ 5) |
 
 ---
@@ -28,7 +28,7 @@ gitGraph
     checkout Thankhun_3010
     commit id: "RED: Fizz JUnit tests"
     commit id: "GREEN: Fizz logic"
-    commit id: "Add About_Author.md (Thankhun)"
+    commit id: "Add About_Author.md (Tankun)"
     checkout main
     merge Thankhun_3010 id: "Merge Fizz & resolve conflicts"
     checkout Tanapoom_2721
